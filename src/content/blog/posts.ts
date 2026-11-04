@@ -5824,7 +5824,7 @@ Readings can provide an illuminating mirror to reveal who you were, are, and are
 
 We all need a little help sometimes when thinking up ideas. Whatever you’re considering, readings will bring an external lens to your situation. Ask your tarot reader to give you new ideas wherever you feel stagnant. Spirit always has ideas!
 
-**With Love and Light,****Claudia*****To Book a Reading Session with Claudia click***: [https://innerinsights.shop/en/card-reading-sessions/](https://innerinsights.shop/en/card-reading-sessions/)`,
+**With Love and Light,****Claudia*****To Book a Reading Session with Claudia click***: [innerinsights.shop/book](/book)`,
   },
   {
     slug: "feeling-emotional-blame-the-eclipse-a-psychics-guide-to-lunar-and-solar-eclipses",

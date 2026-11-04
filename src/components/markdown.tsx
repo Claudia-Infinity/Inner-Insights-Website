@@ -1,37 +1,62 @@
 // Minimal markdown renderer — enough for Claudia's blog posts.
 // Handles: ## h2, ### h3, * list items (grouped into <ul>), paragraphs,
-// inline **bold** and *italic*, blank-line paragraph breaks.
+// inline **bold**, *italic* and [links](url), blank-line paragraph breaks.
+// Links and bold nest either way: **[text](url)** or [**text**](url).
 
 import React from "react";
+import Link from "next/link";
 
 type InlineToken =
   | { type: "text"; value: string }
   | { type: "bold"; value: string }
-  | { type: "italic"; value: string };
+  | { type: "italic"; value: string }
+  | { type: "link"; value: string; href: string };
 
-// Parse inline: **bold** and *italic*. Order matters — bold first, then italic.
+// Parse inline: [text](url), **bold** and *italic*. Order matters — link, then bold, then italic.
 function parseInline(text: string): InlineToken[] {
   const tokens: InlineToken[] = [];
-  const re = /(\*\*([^*]+)\*\*|\*([^*]+)\*)/g;
+  const re = /(\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text)) !== null) {
     if (m.index > last) tokens.push({ type: "text", value: text.slice(last, m.index) });
-    if (m[2] !== undefined) tokens.push({ type: "bold", value: m[2] });
-    else if (m[3] !== undefined) tokens.push({ type: "italic", value: m[3] });
+    if (m[2] !== undefined) tokens.push({ type: "link", value: m[2], href: m[3] });
+    else if (m[4] !== undefined) tokens.push({ type: "bold", value: m[4] });
+    else if (m[5] !== undefined) tokens.push({ type: "italic", value: m[5] });
     last = m.index + m[0].length;
   }
   if (last < text.length) tokens.push({ type: "text", value: text.slice(last) });
   return tokens;
 }
 
+// Only site-relative paths, http(s) and mailto links are rendered as links.
+const isSafeHref = (href: string) => /^(\/(?!\/)|https?:\/\/|mailto:)/i.test(href);
+const isExternal = (href: string) => /^https?:\/\//i.test(href);
+
 function RenderInline({ text }: { text: string }) {
   const tokens = parseInline(text);
   return (
     <>
       {tokens.map((t, i) => {
-        if (t.type === "bold")   return <strong key={i} className="font-semibold text-white">{t.value}</strong>;
-        if (t.type === "italic") return <em key={i} className="italic text-plum-soft">{t.value}</em>;
+        if (t.type === "bold")   return <strong key={i} className="font-semibold text-white"><RenderInline text={t.value} /></strong>;
+        if (t.type === "italic") return <em key={i} className="italic text-plum-soft"><RenderInline text={t.value} /></em>;
+        if (t.type === "link") {
+          if (!isSafeHref(t.href)) return <React.Fragment key={i}>{t.value}</React.Fragment>;
+          const cls = "text-gold underline decoration-gold/40 underline-offset-4 transition-colors hover:decoration-gold";
+          if (t.href.startsWith("/")) {
+            return <Link key={i} href={t.href} className={cls}><RenderInline text={t.value} /></Link>;
+          }
+          return (
+            <a
+              key={i}
+              href={t.href}
+              className={cls}
+              {...(isExternal(t.href) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+            >
+              <RenderInline text={t.value} />
+            </a>
+          );
+        }
         return <React.Fragment key={i}>{t.value}</React.Fragment>;
       })}
     </>
