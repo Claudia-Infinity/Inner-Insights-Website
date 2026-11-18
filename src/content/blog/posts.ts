@@ -13,6 +13,177 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "setting-goals-new-year-vision-board",
+    title: "Setting Goals in November for the New Year with a Vision Board: Turning Your Dreams Into an Aligned Reality",
+    date: "Nov 18, 2026",
+    excerpt: "What if your New Year’s goals came from self-love instead of self-criticism? Here’s why November’s 11-11 portal energy is the perfect time to start your vision board, how to begin with alignment instead of achievement, and a simple daily practice that keeps your vision alive.",
+    image: "/images/blog/setting-goals-new-year-vision-board-hero.png",
+    viewsSeed: 1958272,
+    body: `There is something magical about standing at the edge of a **New Year.**
+
+The calendar hasn’t changed much overnight, and yet something inside us begins to awaken. We find ourselves reflecting on where we’ve been, what we’ve learned, what we want to leave behind, and who we are becoming.
+
+The **arrival of a new year offers a rare gift**: a clean page and the opportunity to write a new chapter with greater intention.
+
+For many people, January begins with resolutions that are born from frustration.
+
+“This year I’ll lose weight.”
+
+“This year I’ll stop procrastinating.”
+
+“This year I’ll finally get my life together.”
+
+But what if goal setting could come from a different place?
+
+What if your goals weren’t rooted in self-criticism, pressure, or the belief that you need to become someone else to be worthy?
+
+What if your goals came from self-love instead?
+
+What if they reflected not only what you want to have, but also how you want to feel?
+
+**This is why I love creating vision boards for my life and for my business.**
+
+A vision board is far more than a collection of beautiful photographs glued onto a poster board. When created intentionally, it becomes a powerful tool that helps bridge the gap between where you are today and the life your soul is calling you to create.
+
+At **Inner Insights**, I believe that lasting transformation happens when action, intuition, and spiritual alignment work together. A vision board helps you bring all three into the same space.
+
+And the month of **November**, with the **11-11** portal energy of good luck, expansion, and manifestation, is a great month to begin the process of creating your vision board(s).
+
+## Why Most New Year’s Resolutions Don’t Last
+
+Every year, people create long lists of goals filled with enthusiasm and determination. Yet within weeks, many of those goals begin to fade into the background.
+
+Why? Because **many resolutions focus solely on outcomes rather than identity.**
+
+We become obsessed with what we want to achieve without asking why we want it in the first place.
+
+We chase numbers, titles, milestones, and accomplishments while overlooking the deeper truth that our external goals are often connected to an internal desire.
+
+Perhaps you don’t just want to earn more money.
+
+Maybe you want freedom.
+
+Maybe you want security.
+
+Maybe you want peace.
+
+Perhaps you don’t only want the dream body.
+
+Maybe you want confidence.
+
+Maybe you want vitality.
+
+Maybe you want to feel at home in your own skin.
+
+Before creating your vision board, it’s worth spending time identifying the feelings behind your goals. Those **feelings often reveal your deepest desires and help ensure that your goals are aligned with your authentic self** rather than external expectations.
+
+## A Vision Board Is A Compass
+
+A vision board is a visual representation of your goals, dreams, values, and intentions.
+
+Using images, affirmations, quotes, symbols, and meaningful words, a vision board helps create a clear picture of the future you’re working toward.
+
+**Think of it as a compass rather than a map.**
+
+It doesn’t tell you exactly how every step will unfold. Instead, it reminds you where your heart is guiding you.
+
+When life becomes busy, overwhelming, or uncertain, your vision board serves as a visual anchor that reconnects you to your purpose.
+
+## The Science and Spirituality Behind Vision Boards
+
+Some people view vision boards purely as a **manifestation tool.** Others see them as a **psychological strategy** that improves focus and motivation.
+
+**I believe they are both.**
+
+When you consistently expose your mind to images that represent your goals, your brain becomes more aware of opportunities that align with those goals. At the same time, visualization helps strengthen belief, and belief influences action.
+
+Spiritually, vision boards invite us to become intentional co-creators of our future. They encourage us to move from wishing to envisioning.
+
+From hoping to believing.
+
+From dreaming to doing.
+
+A vision board alone won’t create your future. But a vision board paired with aligned action can become incredibly powerful.
+
+## Begin with Alignment, Not Achievement
+
+Before you cut out a single picture or search Pinterest for inspiration, pause.
+
+**Take a journal and answer these questions:**
+
+* What more do I want in my life?
+* What am I ready to release?
+* What am I being called toward?
+* What brings me joy?
+* What feels aligned?
+* What would make me proud one year from now?
+
+Allow yourself to dream bigger than your current circumstances. Not from a place of ego. From a place of possibility.
+
+Remember, your vision board isn’t about becoming someone different. It’s about becoming more fully yourself.
+
+## Your Vision Board Is Not a Magic Wand
+
+Let’s have an honest conversation. A vision board is not magic. The board itself doesn’t transform your life. You do.
+
+The images simply serve as reminders. You still have to take action. You still have to show up. You still have to make decisions that align with the future you’re creating.
+
+**Manifestation without action becomes fantasy.** Action without vision becomes burnout. When both work together, transformation becomes possible.
+
+I created two comprehensive and downloadable PDF guides to help you create a powerful vision board that actually works.
+
+The **[“Vision Board Hacks”](https://claudiainfinity.gumroad.com/l/kremsw)** guide is for people needing detailed inspiration while creating their board. The **[“Magnetize Your Vision Board”](https://claudiainfinity.gumroad.com/l/tihgl)** guide is for intuitives who want to create their boards and activate them using the laws of attraction and magical ceremonies to manifest their goals.
+
+## A Powerful Daily Vision Board Practice
+
+Once your vision board is complete, don’t hide it in a closet.
+
+Place it somewhere visible.
+
+**Spend a few moments each day** looking at it.
+
+As you do, ask yourself:
+
+* What action can I take today that supports this vision?
+* Who must I become to create this life?
+* Where am I already making progress?
+* What am I grateful for today?
+
+This practice keeps your goals alive while helping you remain connected to gratitude.
+
+## The Most Important Goal of All
+
+At the start of every year, people often ask what they should accomplish.
+
+I think a better question is: **Who do you want to become?**
+
+Goals matter.
+
+Achievements matter.
+
+Growth matters. But your character, mindset, energy, and beliefs shape everything else.
+
+The most powerful vision boards don’t simply reflect external success. They reflect personal transformation. They help you create a life that feels abundant from the inside out.
+
+## Final Insights
+
+As you prepare for the New Year, remember that your vision board is not about creating a perfect life. It is about creating an intentional one.
+
+You do not need to have all the answers. You do not need to know every step. You do not need to be fearless.
+
+You simply need the courage to envision something greater for yourself and the willingness to take one aligned step at a time.
+
+Your dreams deserve your attention. Your goals deserve your commitment. And your future deserves a vision.
+
+Create a board that reflects not only the life you want to build but also the person you are becoming along the way.
+
+Because the most beautiful transformations happen when your goals align with your soul, and when you take small but mighty steps to create many pathways for your desires to find you.
+
+**Happy 2027 Dear Seeker!** May what you desire in 2027 manifest for you with ease and grace. And may what shows up in your reality be even better than you ever hoped for or expected. The best is yet to come.
+
+*With Love and Light, Claudia*`,
+  },
+  {
     slug: "thanksgiving-traditions-around-the-world",
     title: "A World Connected by Gratitude: Discover the Thanksgiving Traditions That Bring Us Home to What Matters Most",
     date: "Nov 4, 2026",
