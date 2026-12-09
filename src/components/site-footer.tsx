@@ -32,6 +32,24 @@ const SOCIAL: { href: string; label: string; icon: React.ReactNode }[] = [
     ),
   },
   {
+    href: "https://www.youtube.com/@claudiatheimperfectcoachai",
+    label: "YouTube",
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+        <path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3L10 15z" />
+      </svg>
+    ),
+  },
+  {
+    href: "https://x.com/claudiacoachai",
+    label: "X",
+    icon: (
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+        <path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z" />
+      </svg>
+    ),
+  },
+  {
     href: "https://www.linkedin.com/in/claudiavromo/",
     label: "LinkedIn",
     icon: (
@@ -83,7 +101,7 @@ export default function SiteFooter() {
           </p>
           <p className="mt-5 text-xs uppercase tracking-[0.3em] text-gold">Dallas, Texas</p>
 
-          <div className="mt-6 flex items-center gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
             {SOCIAL.map((s) => (
               <a
                 key={s.label}
