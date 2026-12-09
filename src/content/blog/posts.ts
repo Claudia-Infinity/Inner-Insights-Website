@@ -13,6 +13,97 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "holiday-spending-without-debt",
+    title: "Holiday Spending Without Debt: A Life Coach’s Guide to a Joyful, Aligned, Financially Peaceful Season",
+    date: "Dec 2, 2026",
+    excerpt: "Holiday overspending is almost never about money, it’s about emotion. Here’s how to spot the feelings that drive it, set a joy budget, use the 24-hour pause, and create a generous, magical December without debt, guilt, or a financial hangover in January.",
+    image: "/images/blog/holiday-spending-without-debt-hero.png",
+    viewsSeed: 1991647,
+    body: `## The Season That Brings Out Everyone’s Tender Spots
+
+Every December, as the air shifts and the world begins its slow turn toward twinkling lights and cinnamon-spiced everything, something else begins to stir, quietly, almost invisibly, inside people’s hearts.
+
+It’s a mixture of nostalgia, pressure, longing, and expectation, all woven together in a way that makes even the most grounded person feel a little unsteady. You can feel it in the grocery store aisles, in the crowded parking lots, in the way people rush through their days with a kind of frantic tenderness, **trying to create magic while silently hoping they don’t fall short.**
+
+And somewhere in the middle of all that movement, you might find yourself standing in a store holding something you didn’t plan to buy, something that feels like proof of love, or proof of effort, or proof that you’re doing the holidays “right.”
+
+You tell yourself it’s fine, it’s small, it’s just one more thing. But deep down, you know the truth: **the December Holiday Season has a way of pulling you into emotional spending patterns you didn’t consciously choose.**
+
+If you’ve ever entered January with a credit card balance that felt heavier than the winter sky, I want you to hear this with your whole heart: **you are not irresponsible. You are human.** And the holiday season is designed culturally, emotionally, psychologically to make you overspend.
+
+But here’s the part that matters more than anything else: You can rewrite that pattern. You can create a holiday season that feels generous, joyful, abundant **without debt, guilt, or financial hangovers.**
+
+This is the story of how.
+
+## The Emotional Truth Behind Holiday Overspending
+
+Overspending during the holidays is almost never about money. It’s about emotion. The kind of emotion that lives deep in the body and gets activated by memories, expectations, and the desire to make everything feel perfect for everyone else.
+
+There is the part of you that wants to be the thoughtful daughter, the loving partner, the parent who creates magic. There is the part of you that remembers your childhood holidays and tries to recreate or repair them. And there is the part of you that feels the pressure to perform happiness.
+
+Holiday spending is rarely logical. It is deeply emotional. **And when emotion leads, money follows often in directions that don’t feel aligned.**
+
+## Money Is Energy and the Holidays Distort It
+
+Money carries intention, emotion, and meaning. During the holidays, that energy becomes tangled with guilt, obligation, nostalgia, comparison, and the desire to create joy.
+
+**When you spend from misalignment, the energy of the purchase feels heavy. When you spend from intention, the energy feels expansive.**
+
+The goal is not to spend less. The goal is to spend money from alignment.
+
+## A Different Kind of Holiday Story
+
+Imagine a holiday season where you move slowly, intentionally, choosing what matters instead of reacting to pressure. Imagine a December where you feel present instead of rushed, generous instead of depleted, peaceful instead of anxious. Imagine entering January with clarity, confidence, and a sense of financial calm.
+
+This begins with asking yourself what you want this season to feel like not what you want it to look like. Ask yourself: “What do I want to feel in my body when I wake up on a December morning? Peace? Connection? Magic? Simplicity? Joy?” **When you name the feeling, you create the map.**
+
+## The Quiet Power of a “Joy Budget”
+
+A **joy budget** is not a restriction. It’s a boundary that protects your peace. It’s the amount you can spend without creating stress later, a number that feels like freedom.
+
+When you spend within your joy budget, every purchase feels intentional. Every gift carries meaning. Every moment feels lighter.
+
+## The 24-Hour Pause That Changes Everything
+
+One of the **most powerful practices during the holidays is the 24-hour pause**. When you feel the urge to buy something you didn’t plan, something that feels urgent or emotional, you pause. You wait. You breathe. You let the emotion settle.
+
+If you still want it the next day, and it aligns with your joy budget, you buy it. If not, the impulse dissolves.
+
+## The Magic of Low-Cost, High-Meaning Traditions
+
+The most memorable holiday moments are rarely the expensive ones. They are the ones rooted in presence, connection, and intention. A handwritten letter. A cozy movie night. A candlelit gratitude ritual. A walk through the neighborhood lights. A shared recipe. A memory ornament made with love.
+
+People remember how you made them feel not how much you spent. I’m known for the way I wrap gifts and make personalized gift baskets for loved ones. It’s not so much the gifts I give; it’s more about the love and personal effort I put into making something small and intimate feel personalized and thoughtful.
+
+## Protecting Your Financial Energy
+
+Just as you protect your spiritual energy, you must protect your financial energy. Before you shop, pause. Ground yourself. Set an intention. Visualize a golden boundary around your wallet. Remind yourself that you are spending from alignment, not pressure.
+
+## Debt Is Not Failure, It Is Feedback
+
+If you’ve struggled with holiday debt in the past, release the shame. Debt is not a moral flaw. It is a message. It is your soul saying: **“Something about the way I’m spending doesn’t match who I’m becoming.”**
+
+## What a Debt-Free Holiday Season Gives You
+
+It gives you peace in January. It gives you confidence in your choices. It gives you presence with the people you love. It gives you a holiday season that feels like you, not like pressure, not like performance, not like obligation.
+
+**Debt steals joy. Alignment restores it.**
+
+## Final Insights
+
+During the holidays, dear reader, I know your heart gets pulled in a dozen directions at once: nostalgia, pressure, longing, and that quiet desire to make everything magical for everyone around you. And because you care so deeply, it’s easy to slip into spending that feels more like proving your love than choosing from alignment.
+
+None of that makes you irresponsible. It makes you human. This season stirs old memories and tender expectations, and when you understand that emotional landscape, you can begin shifting the pattern and create a holiday experience that feels joyful, grounded, and true to who you are becoming.
+
+A debt-free holiday isn’t about restriction, it’s about slowing down, honoring what you want the season to feel like, and spending from intention instead of pressure. When you set a gentle “joy budget,” pause before impulse purchases, choose meaningful low-cost traditions, and protect your financial energy, you stay connected to what truly matters.
+
+Debt becomes feedback, not failure, guiding you toward choices that honor your values and your future self.
+
+And you, my dear, deserve a December that feels peaceful, a January that feels empowered, and a financial life that supports your growth. I’m right here with you as you navigate it all.
+
+*With Love and Light, Claudia*`,
+  },
+  {
     slug: "setting-goals-new-year-vision-board",
     title: "Setting Goals in November for the New Year with a Vision Board: Turning Your Dreams Into an Aligned Reality",
     date: "Nov 18, 2026",
