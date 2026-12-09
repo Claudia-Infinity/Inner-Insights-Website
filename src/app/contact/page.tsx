@@ -64,18 +64,18 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Right: portrait — White Shirt, blended into bg */}
+          {/* Right: portrait — Red Glasses Cafe, blended into bg */}
           <div className="relative order-first md:order-last md:sticky md:top-44">
             <div className="absolute -inset-8 bg-[radial-gradient(ellipse_at_center,rgba(201,165,102,0.25),transparent_65%)] blur-2xl" aria-hidden />
             <div
               className="relative aspect-[4/5] [mask-image:radial-gradient(ellipse_at_50%_45%,black_55%,transparent_92%)] [-webkit-mask-image:radial-gradient(ellipse_at_50%_45%,black_55%,transparent_92%)]"
             >
               <Image
-                src="/images/claudia/White Shirt.jpg"
+                src="/images/claudia/Red Glasses Cafe.jpeg"
                 alt="Claudia Romo"
                 fill
                 sizes="(min-width: 768px) 45vw, 90vw"
-                className="object-cover"
+                className="object-cover object-[50%_15%]"
               />
             </div>
           </div>
